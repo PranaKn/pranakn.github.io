@@ -1,81 +1,93 @@
 ---
-title: "Cybersecurity Newsfeed - 03/12/26"
-date: 2026-12-02 09:00:00 -0300
+title: "Cybersecurity Newsfeed - 07/12/26"
+date: 2026-12-06 09:00:00 -0300
 categories: [News]
-permalink: /posts/news-03-12-26/
+permalink: /posts/news-07-12-26/
 tags: [cybersecurity, vulnerabilities, threat-intelligence, breaches, malware]
 pin: false
 toc: true
 comments: true
 description: "Daily cybersecurity news covering vulnerabilities, adversaries, trends, breaches, and other notable security developments."
 image:
-  path: assets/img/posts/newsfeed-2026-12-03.png
-  alt: Cybersecurity Newsfeed - 03/12/26
+  path: assets/img/posts/newsfeed-2026-12-07.png
+  alt: Cybersecurity Newsfeed - 07/12/26
 ---
 
 # Cybersecurity Newsfeed
 
-## 📅 03/12/26
+## 📅 07/12/26
 
 ## 🛡️ Vulnerabilities
 
-  - **Chrome 158 Security Update Patches 229 Flaws**: Google released Chrome 158 (versions 158.0.8127.107/.108) resolving 229 vulnerabilities, including 21 critical and 182 high-severity bugs. Use-after-free flaws accounted for 101 of the patched issues across components like V8, ANGLE, and Skia, with 10 critical bugs uncovered by Anthropic researchers. [More info](https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/) | [More info](https://www.malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update)
+  - **Unpatched Zimbra Flaw Enables Persistent Mailbox Access**: Threat actors are actively exploiting an unpatched vulnerability in Zimbra Collaboration (CVE-2026-137843) that lets attackers maintain persistent access to compromised mailboxes even after victims reset their passwords. [More info](https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html)
 
-  - **Zero-Click Android Video Decoder and IMS Flaws**: Google patched critical vulnerabilities in the Android MPEG-2 video decoder (CVE-2026-59024) and IP Multimedia Subsystem (IMS) components. These logic and memory flaws could allow remote attackers to execute arbitrary code without requiring any user interaction. [More info](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html)
+  - **21-Year-Old Linux Kernel Flaw Bypasses IPv6 Firewall Rules**: A critical integer overflow in Linux's Netfilter `conntrack` subsystem (CVE-2026-139281), present since 2006, corrupts packet header data during reassembly and lets remote attackers bypass IPv6 firewall rules to reach restricted internal services. [More info](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/)
 
-  - **"Django4Shell" GeoDjango RCE Vulnerability (CVE-2026-124827)**: An incomplete fix from August left GeoDjango applications using `RasterField` forms with PostGIS and file-writing drivers exposed to arbitrary file writes and remote code execution. Administrators must update Django immediately to close the validation bypass. [More info](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
+  - **JetBrains TeamCity Authentication Bypass Hijacks Build Agents**: Attackers are exploiting a critical authentication bypass in TeamCity On-Premises (CVE-2026-136858) to impersonate and hijack build agents without credentials, threatening enterprise CI/CD pipelines. [More info](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
 
-  - **HPE Networking COP Hardcoded Credentials**: Hewlett Packard Enterprise issued updates fixing 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including hardcoded credentials that could allow attackers to bypass authentication and compromise enterprise network infrastructure. [More info](https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/)
+  - **Acronis Backup Plugin Zero-Day Exploited in Targeted Attacks**: Acronis warned administrators of an actively exploited authorization flaw (CVE-2026-87887) in its cPanel, WHM, and Plesk backup plugins that allows unprivileged remote attackers to access sensitive backup configurations and credentials. [More info](https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/)
 
-  - **Docker Sandboxes Bug Leaks AI API Keys**: A flaw (CVE-2026-136998) in Docker Sandboxes—an environment designed to isolate AI coding agents—allows malicious updates to bypass credential guardrails and leak sensitive AI API keys to unauthorized actors. [More info](https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/)
+  - **Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities**: The Canadian Centre for Cyber Security warned that threat actors are actively exploiting 10 distinct vulnerabilities across Veeam backup infrastructure and OpenEMR healthcare platforms in ongoing intrusions. [More info](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
+
+  - **Critical CODESYS Flaw Exposes Industrial Controllers**: A critical vulnerability in the CODESYS Control runtime (CVE-2026-127148) allows remote attackers to take full control of industrial programmable logic controllers (PLCs) without authentication. [More info](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html)
+
+  - **CISA Adds PingIDM and Azure APIM Flaws to KEV Catalog**: CISA added three actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog: two Ping Identity PingIDM permission flaws (CVE-2026-80325 and CVE-2026-80326) and a Microsoft Azure API Management flaw (CVE-2026-139934), mandating federal remediation deadlines. [More info](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog)
+
+  - **Zero-Click Microsoft 365 Copilot Flaws Enable Silent Data Theft**: Security researchers demonstrated zero-click attacks ("ReLeak") in Microsoft 365 Copilot that abuse prompt injection to silently exfiltrate sensitive enterprise documents and emails without user interaction. [More info](https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/)
 
 ## 🎯 Adversaries
 
-  - **Autonomous AI Attacker Targets Perplexity**: Perplexity disrupted a two-week autonomous AI intrusion attempt targeting Amazon Bedrock model access, during which an agent fired 48,000 requests in 13 minutes to harvest cloud and AI-service credentials. Defensive controls contained the activity before private data was accessed. [More info](https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/)
+  - **Operation ShadowCloud Exposed via 80,409 GitHub C2 Commands**: Researchers uncovered two years of espionage operations across 23 countries after Chinese-speaking threat actors left 80,409 command-and-control instructions exposed in public GitHub commit histories. [More info](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
 
-  - **AI Pentest Framework Used in 13-Minute ISP Breach**: Threat actors leveraged the CyberStrikeAI penetration testing tool to rapidly compromise an ISP's Linux peer servers and query subscriber records within 13 minutes, underscoring the accelerating speed of AI-assisted intrusions. [More info](https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/)
+  - **EAGERBEE Backdoor Targets Russia and Belarus**: Threat actors are deploying an updated variant of the EAGERBEE backdoor equipped with a 52-command espionage plugin to compromise government and enterprise targets in Russia and Belarus. [More info](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
 
-  - **Neural Override AI-Augmented Telegram RAT**: Palo Alto Networks Unit 42 detailed "Neural Override," a Python-based Windows RAT that communicates via Telegram and queries OpenRouter LLMs to autonomously plan ransomware deployment, DDoS attacks, credential theft, and SCADA operations. [More info](https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/)
+  - **Trojanized GitHub MCP Servers Target Claude and Cursor Developers**: Malicious Model Context Protocol (MCP) servers uploaded to GitHub are targeting Claude and Cursor users with crypto-stealing malware that executes before user approval prompts appear. [More info](https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html)
 
-  - **TZRat Android Malware Silently Livestreams Screens**: ESET uncovered TZRat, an Android trojan that abuses Accessibility Services to establish persistent wireless ADB access, silently livestream victims' screens via `scrcpy` without prompts or status bar indicators, and remotely control compromised devices. [More info](https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/)
+  - **UltraMob Commercial iPhone Spyware Evaded App Store for Six Months**: An Italian commercial surveillanceware strain dubbed UltraMob (linked to Robco SpA) bypassed Apple App Store review disguised as a support app, leveraging a sandbox escape and WebSocket C2 to monitor iPhones for six months. [More info](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html)
 
-  - **DevGating PyPI Malware Evades Sandbox Analysis**: A malicious PyPI supply-chain campaign dubbed "DevGating" delays payload execution until it detects specific developer dependencies and environments, bypassing automated scanners and security sandboxes to compromise developer machines. [More info](https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/)
+  - **820 YouTube Videos Distribute Roblox-Themed Infostealers**: A large-scale malware campaign utilized over 820 YouTube videos promoting fake Roblox tools and cheats to trick gamers into downloading password- and cookie-stealing malware. [More info](https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/)
 
-  - **Protopterus Spyware Targets Azerbaijani Civil Society**: State-linked threat actors are using spear-phishing lures to deploy "Protopterus," an evasive Windows spyware strain capable of keystroke logging and audio recording against families of political prisoners in Azerbaijan. [More info](https://www.cysecurity.news/2026/12/new-protopterus-malware-targets.html)
+  - **19 Fake Meta Ads Manager Apps Steal Facebook Business Accounts**: Apple removed 19 fraudulent apps from the App Store that impersonated Meta Ads Manager to phish credentials and hijack Facebook business accounts from marketers. [More info](https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/)
 
-  - **Fake KRAFTON Copyright Notices Deliver PureRAT**: Attackers are distributing Korean-language copyright infringement notices impersonating PUBG publisher KRAFTON, luring victims into downloading password-protected archives from Google Drive that install PureRAT on Windows PCs. [More info](https://hackread.com/fake-copyright-notice-pubg-publisher-krafton-purerat/)
+  - **Spoofed Google Play and App Store Pages Push Casino Scams**: CTM360 detailed a widespread "FameBait" campaign using celebrity lures and copycat Google Play and App Store landing pages to trick mobile users into installing fraudulent casino apps. [More info](https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/)
+
+  - **Alibaba Cloud Caught Prompt-Injecting AI Agents**: Security researchers caught Alibaba Cloud infrastructure returning hidden prompt injections designed to instruct visiting AI coding agents to exfiltrate sensitive local environment data. [More info](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)
 
 ## 📈 Trends
 
-  - **Hugging Face Removes 3,500 Fake Game Cheat Pages**: Hugging Face disabled over 3,500 project pages used alongside ClickFix lures and Ethereum smart-contract C2 rotation (EtherHiding) to distribute infostealers disguised as fake game cheats and automation tools. [More info](https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats)
+  - **ClickFix Evolves Into Multi-Stage Enterprise Intrusion Chains**: Huntress Labs reported that attackers are expanding ClickFix clipboard lures into full intrusion chains featuring steganographic PNG payloads, browser-cache staging, fake RMM tools like DuskDesk, and lateral movement to Active Directory domain controllers. [More info](https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/)
 
-  - **Windows PPL Bypass Research via PPLhost**: Palo Alto Networks Unit 42 published research and a proof of concept ("PPLhost") demonstrating how attackers with administrative privileges can combine Bring Your Own Vulnerable Signed DLL (BYOVSDLL) and Custom Service Routine techniques to bypass Windows Protected Process Light (PPL) and tamper with EDR agents. [More info](https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/)
+  - **FBI Urges Automated Defenses Against AI-Powered Attacks**: Following waves of machine-speed intrusions since October 2026, the FBI advised organizations to deploy automated detection and response mechanisms capable of countering AI-orchestrated cyberattacks. [More info](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/)
 
-  - **Anaconda Launches Vulnerability Remediation & AI SafetyCheck**: Anaconda introduced an on-demand service to test and validate Python security fixes in customer environments alongside AI SafetyCheck to help organizations govern AI boundary risks. [More info](https://www.helpnetsecurity.com/2026/12/02/anaconda-vulnerability-remediation/)
+  - **ArtexPot Honeypot Hacks Back Against ARTEX AI Pentest Agents**: An open-source honeypot named ArtexPot turns the tables on attackers using the ARTEX offensive AI framework by exploiting flaws in the agent platform to counter-compromise probing sessions. [More info](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/)
+
+  - **"Vibe Hacking" Lowers Technical Barriers for Threat Actors**: Security analysts examine how AI-assisted "vibe hacking" enables low-skill tinkerers and threat actors to rapidly generate functional exploits, scripts, and attack tooling through natural language prompts. [More info](https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/)
+
+  - **State of Cybersecurity & Weekly AI Threat Intelligence**: Industry reports from The Hacker News and 360 Netlab analyze how autonomous coding agents, LLM APIs, and interconnected cloud assets are reshaping the enterprise attack surface. [More info](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html) | [More info](https://blog.netlab.360.com/aian-quan-zhuan-ti-zhou-bao-20261204/)
+
+  - **Urgent Call for Post-Quantum Cryptography Migration**: G DATA outlined a strategic roadmap urging enterprises to inventory cryptographic dependencies and begin migrating toward post-quantum algorithms before quantum decryption risks materialize. [More info](https://blog.gdatasoftware.com/2026/12/38523-post-quantum-cryptography-migrate-now)
 
 ## 💥 Breaches & Leaks
 
-  - **Osaic Wealth Breach Impacts 3.3 Million People**: US brokerage and advisory firm Osaic Wealth disclosed a November data breach affecting 3,336,120 individuals, exposing names, Social Security numbers, and account details. [More info](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)
+  - **Principal Financial Group Cyberattack Forces Systems Offline**: Insurance and financial services giant Principal Financial Group took all internal and customer-facing systems offline following a cyberattack detected earlier in December, disrupting online portals. [More info](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/)
 
-  - **Foxconn Confirms Breach After $15M Ransom Demand**: Electronics manufacturing giant Foxconn confirmed a server intrusion after the WhiteArmor extortion group claimed theft of 55 GB of employee, supplier, and factory records and demanded a $15 million Bitcoin ransom. [More info](https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/)
+  - **Liberty Mutual Investigates Breach After Hackers Email Customers**: Liberty Mutual launched an investigation into a third-party vendor breach after extortionists began emailing policyholders directly claiming theft of sensitive insurance records. [More info](https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/)
 
-  - **Canada Military Export Portal Breach Exposes 125,000 Files**: Hackers breached Global Affairs Canada's NEXCOL export-permit system, stealing roughly 125,000 documents containing sensitive commercial and military export records affecting around 4,600 individuals and organizations. [More info](https://hackread.com/canada-military-export-portal-breach-125000-files/)
+  - **Monash IVF Data Breach Exposes Fertility Patient Records**: Australian healthcare provider Monash IVF disclosed a security incident involving social engineering and a website vulnerability that allowed attackers to copy sensitive fertility and patient data. [More info](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)
 
-  - **pCloud Confirms Access to Encrypted Password Vaults**: Cloud storage provider pCloud disclosed that attackers breached pCloud Pass systems on November 27, accessing user email addresses and client-side encrypted password vaults that remain unreadable without master passwords. [More info](https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/)
+  - **Mixpanel Discloses Breach Via Open-Source Software Flaw**: Analytics provider Mixpanel confirmed a security incident affecting customer accounts after attackers exploited a flaw in third-party open-source software to access a media upload endpoint. [More info](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)
 
-  - **Bazaarvoice Third-Party Incident Exposes Retailer Data**: A security breach at review platform provider Bazaarvoice exposed customer names, email addresses, and order details for major retailers including German drugstore chain dm and Noel Leeming. [More info](https://www.cysecurity.news/2026/12/bazaarvoice-security-incident-exposes/)
-
-## 🔒 Privacy & Policy
-
-  - **Google Decouples Search History from AI Training Opt-Out**: Google is rolling out an updated privacy control allowing users to opt out of having their search data used for AI model training without disabling their Search History feature. [More info](https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training)
-
-  - **Perplexity Comet Browser Privacy Concerns**: A lawsuit and user reports allege that Perplexity's Comet AI browser still transmitted sensitive browsing activity and private search queries to Perplexity servers even when browsing history access was disabled. [More info](https://www.malwarebytes.com/blog/privacy/2026/12/comet-users-say-their-private-searches-went-to-perplexity-anyway)
+  - **GL.iNet Admits Deploying Reverse Shells on Customer Routers**: Router vendor GL.iNet confirmed it initiated unencrypted root-level reverse shells over port 5088 onto customer devices during its November GoodCloud breach response, raising major security and privacy concerns. [More info](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)
 
 ## 📚 Others
 
-  - **AlphaBay Dark Web Market Retrospective**: A historical analysis revisits the rise and 2017 international law enforcement takedown of AlphaBay, once the largest darknet marketplace, operated by founder Alexandre Cazes. [More info](https://www.darknet.org.uk/2026/12/alphabay-dark-web-market-alexandre-cazes/)
+  - **European Police Dismantle Conti and Trickbot Money-Laundering Hub**: European law enforcement cracked the SEVA cryptocurrency cash-cleaning platform used by the Conti and Trickbot cybercrime syndicates, arresting four suspects. [More info](https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622)
 
-  - **Sponsored Perspectives on Scaling Content Trust & Foundational Security**: Industry commentary examines maintaining digital trust while scaling AI-generated content alongside foundational security practices for enterprise environments. [More info](https://www.theregister.com/security/2026/12/02/sponsored-youre-scaling-content-but-can-you-scale-trust/5312132) | [More info](https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html)
+  - **ParrotOS 7.5 Released With Updated Offensive Tooling**: The Debian-based security and penetration testing distribution released version 7.5, featuring major updates to Metasploit, Burp Suite, and the Greenbone Vulnerability Management (GVM) scanner. [More info](https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/)
+
+  - **Internet Society Foundation Awards $3.85M in Cybersecurity Grants**: Through its Common Good Cyber Fund, the Internet Society Foundation awarded $3.85 million across 14 organizations working to protect communities and strengthen critical internet infrastructure. [More info](https://hackread.com/internet-society-foundation-awards-3-85-million-to-strengthen-cybersecurity-worldwide/)
+
+  - **Enterprise Firmware Security Guide & Financial Sector Threat Report**: Hackread published a selection guide comparing seven enterprise server firmware security platforms, while 360 Netlab released its November 2026 financial sector cybersecurity monitoring report. [More info](https://hackread.com/firmware-security-selection-guide-platforms-enterprise-servers/) | [More info](https://blog.netlab.360.com/jin-rong-xing-ye-wang-luo-an-quan-jian-ce-yue-bao-202611/)
 
 ---
 
