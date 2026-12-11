@@ -1,21 +1,21 @@
 ---
-title: "Cybersecurity Newsfeed - 10/12/26"
+title: "Cybersecurity Newsfeed - 11/12/26"
 date: 2026-12-10 21:18:00 -0300
 categories: [News]
-permalink: /posts/news-10-12-26/
+permalink: /posts/news-11-12-26/
 tags: [cybersecurity, vulnerabilities, threat-intelligence, breaches, malware]
 pin: false
 toc: true
 comments: true
 description: "Daily cybersecurity news covering vulnerabilities, adversaries, trends, breaches, and other notable security developments."
 image:
-  path: assets/img/posts/newsfeed-2026-12-10.png
-  alt: Cybersecurity Newsfeed - 10/12/26
+  path: assets/img/posts/newsfeed-2026-12-11.png
+  alt: Cybersecurity Newsfeed - 11/12/26
 ---
 
 # Cybersecurity Newsfeed
 
-## 📅 10/12/26
+## 📅 11/12/26
 
 ## 🛡️ Vulnerabilities
 
