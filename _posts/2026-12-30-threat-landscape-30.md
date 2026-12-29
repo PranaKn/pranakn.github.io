@@ -1,15 +1,15 @@
 ---
 title: "Cybersecurity Threat Landscape — December 2026"
-date: 2026-12-28 09:00:00 -0300
+date: 2026-12-29 09:00:00 -0300
 categories: [Threat Intelligence]
-permalink: /posts/threat-landscape-december-28-12-26/
+permalink: /posts/threat-landscape-december-30-12-26/
 tags: [cybersecurity, threat-landscape, ransomware, espionage, vulnerabilities, ai-security, supply-chain, identity]
 pin: false
 toc: true
 comments: true
 description: "December 2026 cybersecurity threat landscape analysis covering autonomous AI intrusions, mass Microsoft IIS exploitation, cloud identity compromise, manufacturing shutdowns, and post-quantum readiness."
 image:
-  path: assets/img/posts/threat-landscape-2026-12.png
+  path: assets/img/posts/threat-landscape-2026-30.png
   alt: Cybersecurity Threat Landscape — December 2026
 ---
 
